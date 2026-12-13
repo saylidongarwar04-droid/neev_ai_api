@@ -1,0 +1,16 @@
+{
+  "name": "neevcloud-model-api-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JavaScript Playwright automation and Excel test cases for NeevCloud Model API",
+  "scripts": {
+    "generate:test-cases": "node scripts/generate-test-cases.js",
+    "test": "playwright test",
+    "test:flow": "playwright test tests/model-api-flow.spec.js",
+    "flow:persistent": "node scripts/run-model-api-flow.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "exceljs": "^4.4.0"
+  }
+}
